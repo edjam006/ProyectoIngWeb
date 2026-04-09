@@ -1,0 +1,30 @@
+@model ProyectoIngenieriaMVC.Models.Usuario
+
+@{
+    ViewData["Title"] = "Editar Usuario";
+}
+
+<link rel="stylesheet" href="~/css/usuario/editar.css" />
+
+<div class="form-contenedor">
+    <h2>Editar Usuario</h2>
+
+    <form method="post" class="formulario-usuario">
+        <input type="hidden" name="Id" value="@Model.Id" />
+
+        <div class="campo">
+            <label>Nombre:</label>
+            <input type="text" name="Nombre" value="@Model.Nombre" />
+        </div>
+
+        <div class="campo">
+            <label>Correo:</label>
+            <input type="email" name="Correo" value="@Model.Correo" />
+        </div>
+
+        <div class="acciones">
+            <button type="submit">Actualizar</button>
+            <a href="/Usuario">Cancelar</a>
+        </div>
+    </form>
+</div>

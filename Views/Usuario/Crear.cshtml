@@ -1,0 +1,26 @@
+@{
+    ViewData["Title"] = "Crear Usuario";
+}
+
+<link rel="stylesheet" href="~/css/usuario/crear.css" />
+
+<div class="form-contenedor">
+    <h2>Crear Usuario</h2>
+
+    <form method="post" class="formulario-usuario">
+        <div class="campo">
+            <label>Nombre:</label>
+            <input type="text" name="Nombre" />
+        </div>
+
+        <div class="campo">
+            <label>Correo:</label>
+            <input type="email" name="Correo" />
+        </div>
+
+        <div class="acciones">
+            <button type="submit">Guardar</button>
+            <a href="/Usuario">Cancelar</a>
+        </div>
+    </form>
+</div>

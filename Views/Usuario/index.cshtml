@@ -1,0 +1,50 @@
+@model List<ProyectoIngenieriaMVC.Models.Usuario>
+
+@{
+    ViewData["Title"] = "Usuarios";
+}
+
+<link rel="stylesheet" href="~/css/usuario/index.css" />
+
+<div class="usuarios-contenedor">
+    <h2>Gestión de Usuarios</h2>
+
+    <div class="barra-acciones">
+        <a href="/Usuario/Crear">Nuevo Usuario</a>
+        <a href="/Account/Logout">Cerrar Sesión</a>
+    </div>
+
+    <table class="tabla-usuarios">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="4" class="sin-datos">No hay usuarios registrados.</td>
+                </tr>
+            }
+            else
+            {
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Id</td>
+                        <td>@item.Nombre</td>
+                        <td>@item.Correo</td>
+                        <td>
+                            <a href="/Usuario/Editar/@item.Id">Editar</a>
+                            <a href="/Usuario/Eliminar/@item.Id">Eliminar</a>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

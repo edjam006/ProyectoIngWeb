@@ -1,0 +1,32 @@
+.usuarios-contenedor {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.barra-acciones {
+    margin: 20px 0;
+}
+
+.barra-acciones a {
+    margin-right: 15px;
+}
+
+.tabla-usuarios {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-usuarios th,
+.tabla-usuarios td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabla-usuarios th {
+    font-weight: bold;
+}
+
+.sin-datos {
+    text-align: center;
+}
